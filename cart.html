@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    body{
+      background:#f1f3f6;
+    }
+
+    /* PAGE WRAPPER */
+    .container{
+      max-width:1100px;
+      margin:40px auto;
+      padding:20px;
+    }
+
+    h1{
+      text-align:center;
+      color:#2874f0;
+      margin-bottom:20px;
+    }
+
+    /* CART GRID (CENTERED + BALANCED) */
+    .cart-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+      justify-content:center;
+      align-items:stretch;
+    }
+
+    /* CARD */
+    .card{
+      background:white;
+      padding:15px;
+      border-radius:12px;
+      text-align:center;
+      box-shadow:0 6px 15px rgba(0,0,0,0.15);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:130px;
+      height:130px;
+      object-fit:contain;
+      margin-bottom:10px;
+    }
+
+    .price{
+      font-weight:bold;
+      color:green;
+      margin-top:8px;
+    }
+
+    /* EMPTY STATE */
+    .empty{
+      text-align:center;
+      font-size:18px;
+      margin-top:50px;
+      color:gray;
+    }
+
+    /* CART ICON STYLE */
+    .cart-link{
+      text-decoration:none;
+      background:white;
+      padding:6px 12px;
+      border-radius:8px;
+      color:#2874f0;
+      font-weight:bold;
+      display:inline-flex;
+      align-items:center;
+      gap:6px;
+      transition:0.3s;
+    }
+
+    .cart-link:hover{
+      background:#2874f0;
+      color:white;
+      transform:scale(1.05);
+    }
+
+  </style>
+</head>
+
+<body class="cart-page">
+<!-- NAVBAR -->
+<div id="navbar"></div>
+
+<div class="container">
+
+  <h1>🛒 Your Cart Items</h1>
+
+  <div id="cartItems" class="cart-grid"></div>
+
+</div>
+
+<script src="js/navbar.js"></script>
+
+<script>
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  let container = document.getElementById("cartItems");
+
+  function showCart(){
+
+    if(cart.length === 0){
+      container.innerHTML = `<p class="empty">Your cart is empty 😔</p>`;
+      return;
+    }
+
+    container.innerHTML = cart.map(item => `
+      <div class="card">
+        <img src="${item.thumbnail}">
+        <h3>${item.title}</h3>
+        <p class="price">₹${item.price}</p>
+      </div>
+    `).join("");
+  }
+
+  showCart();
+</script>
+
+</body>
+</html>

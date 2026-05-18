@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Main Auth Page</title>
+  <style>
+    body{
+      margin:0;
+      font-family:Arial;
+      background:#f1f3f6;
+      text-align:center;
+    }
+
+    .tabs{
+      display:flex;
+      justify-content:center;
+      margin-top:20px;
+    }
+
+    .tabs button{
+      padding:10px 20px;
+      border:none;
+      cursor:pointer;
+      background:#ddd;
+      font-weight:bold;
+    }
+
+    .tabs .active{
+      background:#2874f0;
+      color:white;
+    }
+
+    iframe{
+      width:100%;
+      height:500px;
+      border:none;
+      margin-top:20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="tabs">
+  <button id="signupTab" class="active" onclick="showSignup()">Signup</button>
+  <button id="loginTab" onclick="showLogin()">Login</button>
+</div>
+
+<!-- iframe -->
+<iframe id="frame" src="signup.html"></iframe>
+
+<script>
+function showSignup(){
+  document.getElementById("frame").src = "signup.html"
+
+  document.getElementById("signupTab").classList.add("active")
+  document.getElementById("loginTab").classList.remove("active")
+}
+
+function showLogin(){
+  document.getElementById("frame").src = "login.html"
+
+  document.getElementById("loginTab").classList.add("active")
+  document.getElementById("signupTab").classList.remove("active")
+}
+</script>
+
+</body>
+</html>

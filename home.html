@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home - Mini Flipkart</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    body{
+      background:#f1f3f6;
+    }
+
+    /* HERO */
+    .hero{
+      background:linear-gradient(135deg,#2874f0,#5aa0ff);
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+      margin:20px;
+      border-radius:15px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .hero h1{
+      font-size:34px;
+      margin-bottom:10px;
+    }
+
+    .hero p{
+      max-width:750px;
+      margin:auto;
+      font-size:16px;
+      line-height:1.6;
+      opacity:0.9;
+    }
+
+    .hero a{
+      display:inline-block;
+      margin-top:18px;
+      padding:12px 20px;
+      background:white;
+      color:#2874f0;
+      font-weight:bold;
+      border-radius:8px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .hero a:hover{
+      transform:scale(1.05);
+    }
+
+    /* SECTION BOX */
+    .section{
+      max-width:900px;
+      margin:30px auto;
+      background:white;
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .section h2{
+      color:#2874f0;
+      margin-bottom:10px;
+    }
+
+    .section p{
+      color:#444;
+      line-height:1.7;
+      margin-bottom:10px;
+    }
+
+    /* FLOW */
+    .highlights{
+      max-width:900px;
+      margin:25px auto;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:15px;
+      padding:0 15px;
+    }
+
+    .box{
+      background:white;
+      padding:18px;
+      text-align:center;
+      border-radius:12px;
+      font-weight:600;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .box:hover{
+      transform:translateY(-5px);
+      background:#eaf2ff;
+    }
+
+    /* IMAGE GRID */
+    .grid{
+      max-width:1000px;
+      margin:30px auto;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:15px;
+      padding:0 15px;
+    }
+
+    .grid img{
+      width:100%;
+      height:170px;
+      object-fit:cover;
+      border-radius:12px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+      transition:0.3s;
+    }
+
+    .grid img:hover{
+      transform:scale(1.05);
+    }
+
+    /* CTA */
+    .cta{
+      text-align:center;
+      margin:40px 20px;
+      padding:35px;
+      background:linear-gradient(135deg,#2874f0,#5aa0ff);
+      color:white;
+      border-radius:15px;
+    }
+
+    .cta a{
+      display:inline-block;
+      margin-top:15px;
+      padding:12px 18px;
+      background:white;
+      color:#2874f0;
+      font-weight:bold;
+      border-radius:8px;
+      text-decoration:none;
+    }
+
+    .title{
+      text-align:center;
+      font-size:24px;
+      margin-top:30px;
+      color:#2874f0;
+      font-weight:bold;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div id="navbar"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Welcome to MiniMart 🚀</h1>
+
+  <p>
+    A simple ecommerce shopping experience where users can browse products,
+    search items, add to cart, and see live price updates instantly.
+  </p>
+
+  <a href="products.html">Start Shopping 🛍️</a>
+</div>
+
+<!-- INTRO SECTION -->
+<div class="section">
+  <h2>🛍️ Smart Shopping Experience</h2>
+
+  <p>
+    This is a frontend ecommerce project that simulates real online shopping.
+    Users can explore products, filter items, and manage cart dynamically.
+  </p>
+
+  <p>
+    The goal of this project is to understand how real ecommerce applications work using JavaScript.
+  </p>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="title">How It Works</div>
+
+<div class="highlights">
+
+  <div class="box">1️⃣ Browse Products</div>
+  <div class="box">2️⃣ Search Items</div>
+  <div class="box">3️⃣ Add to Cart</div>
+  <div class="box">4️⃣ View Total Bill</div>
+
+</div>
+
+<!-- IMAGE SHOWCASE -->
+<div class="title">Trending Products</div>
+
+<div class="grid">
+
+  <img src="https://tse4.mm.bing.net/th/id/OIP.bkzek75iDsJYY-1GivW87AHaEk?pid=Api&P=0&h=180">
+  <img src="https://www.cloudways.com/blog/wp-content/uploads/Ecommerce-Shopping-Infographics.png">
+  <img src="https://www.pngplay.com/wp-content/uploads/6/E-Commerce-Logo-Background-PNG-Image.png">
+  <img src="https://tse4.mm.bing.net/th/id/OIP.IvRT4qmoieUgkM-IL2gsfwHaEL?pid=Api&P=0&h=180">
+
+</div>
+
+<!-- FINAL CTA -->
+<div class="cta">
+  <h2>Ready to Explore Products?</h2>
+  <p>Click below and start your shopping experience now.</p>
+  <a href="products.html">Go to Products 🛒</a>
+</div>
+
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>Flipkart Clone</h3>
+      <p>Your one-stop shop for electronics and gadgets.</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: support@minimart.com</p>
+      <p>Phone: +91 9000000000</p>
+
+      <div class="social-icons">
+
+        <a href="#">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 MiniMart Clone | All Rights Reserved
+  </div>
+
+</footer>
+
+<!-- SCRIPTS -->
+<script src="js/navbar.js"></script>
+<script src="js/common.js"></script>
+
+
+</body>
+</html>
